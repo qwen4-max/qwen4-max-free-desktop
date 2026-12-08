@@ -1,0 +1,6 @@
+{
+  "provider": "openrouter",
+  "model": "qwen/qwen4-max",
+  "maxContextTokens": 1000000,
+  "supportsImageVideo": true
+}

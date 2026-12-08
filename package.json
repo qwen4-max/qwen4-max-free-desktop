@@ -1,0 +1,9 @@
+{
+  "name": "qwen4-max-router",
+  "version": "4.0.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "route": "node --experimental-strip-types src/openrouter_client.ts"
+  }
+}
